@@ -1,0 +1,10 @@
+# Environnement du projet manioc (Python 3.11)
+opencv-python      # recadrage, couleur, forme
+numpy
+pandas             # lecture de data/metadata.csv
+matplotlib         # affichage des images et des courbes
+# scikit-image     # bloqué par Windows (Smart App Control) : GLCM et LBP recodés avec NumPy dans 02_caracteristiques.py
+scikit-learn       # SVM, Random Forest, découpage par blocs, métriques
+streamlit          # application de diagnostic
+ipykernel          # pour utiliser des notebooks dans VS Code
+tensorflow       # CNN et MobileNetV2(sinon Google Colab)

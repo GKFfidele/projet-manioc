@@ -1,0 +1,12 @@
+# Archives pour Colab (trop lourdes, recréables à partir de data/recadre)
+data/*.zip
+# Ancien fichier de métadonnées (remplacé par metadata_4classes.csv)
+data/metadata.csv
+# Python / éditeurs
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+# Fichiers temporaires
+docs/controle_qualite/_a_supprimer_*
+~$*
