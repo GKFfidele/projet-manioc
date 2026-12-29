@@ -5,7 +5,7 @@ Projet de Master (Intro IA) : reconnaître, à partir d'une photo d'une **foliol
 SVM, Random Forest, CNN simple, MobileNetV2 (transfer learning).
 
 Explication complète du projet (choix, méthode, résultats, limites) : voir le document d'équipe partagé.
-Le code a été écrit avec l'aide d'un assistant IA (Claude), à partir des documentations officielles citées en commentaire dans chaque script.
+Le code a été écrit à partir des documentations officielles citées en commentaire dans chaque script.
 
 ## Données
 
