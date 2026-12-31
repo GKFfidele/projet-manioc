@@ -304,6 +304,12 @@ with onglet_diag:
             with col_photo:
                 a, b = st.columns(2)
                 originale = cv.imdecode(np.frombuffer(octets, np.uint8), cv.IMREAD_REDUCED_COLOR_4)
+                # vignette carrée (bords clairs) pour que la photo et la foliole recadrée aient la même taille
+                h, w = originale.shape[:2]
+                cote = max(h, w)
+                originale = cv.copyMakeBorder(originale, (cote - h) // 2, cote - h - (cote - h) // 2,
+                                              (cote - w) // 2, cote - w - (cote - w) // 2,
+                                              cv.BORDER_CONSTANT, value=(244, 248, 242))
                 a.image(originale, channels="BGR", caption="Photo envoyée", width="stretch")     # [4]
                 b.image(image, channels="BGR", caption="Foliole recadrée (224 × 224)", width="stretch")
 
