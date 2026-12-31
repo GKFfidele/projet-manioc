@@ -82,3 +82,7 @@ Pour le notebook 04 : zipper `data/recadre` + `data/split.csv` + `data/metadata_
 - Dossier Drive de l'équipe : https://drive.google.com/drive/folders/1DovWSrwqphlgtoUgQS8ybafRp0jyMpzT
 - Tableau de suivi de la collecte : https://docs.google.com/spreadsheets/d/1mr-lUg8KbNGdzc97e2fbtuwQT1QDOHCa5zxDNoWS5nQ/edit
 - Notebook 04 sur Colab : https://colab.research.google.com/drive/1JA4BtvPLNvEXPrwcGdKY5xZTnC4vr-HR
+
+## Application en ligne
+
+ManiocScan, l'application de diagnostic (4 modèles) : https://maniocscan.streamlit.app
