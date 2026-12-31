@@ -1,0 +1,10 @@
+# Environnement de travail complet (entraînement, notebooks) — Python 3.11, conda env « manioc »
+opencv-python==5.1.0.95
+numpy
+pandas
+matplotlib
+scikit-learn==1.9.1
+streamlit
+ipykernel
+tensorflow        # CNN et MobileNetV2 (bloqué par Windows Smart App Control : entraînement sur Google Colab)
+tf2onnx           # conversion des réseaux en ONNX (notebooks/05_export_onnx.py)
